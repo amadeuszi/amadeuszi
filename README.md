@@ -1,13 +1,13 @@
 ### Hi, I'm Amadeusz 👋
 
-I'm an AI engineer from Poland, writing code professionally since 2017.
+I'm an AI engineer from Poland, and a software engineer since 2017.
 These days I build AI agents: assistants that hold a conversation, call tools and look things up before they answer.
 
 ---
 
 #### What I work on
 
-In the Applied AI team at [Zoovu](https://www.zoovu.com), working on **Zoe**, its AI product advisor.
+AI Engineer in the Applied AI team at [Zoovu](https://www.zoovu.com), working on **Zoe**, its AI product advisor.
 
 - **Agents and tool calling:** the advisor drives real product configurators
 - **MCP servers** and **RAG** over client manuals and catalogues
