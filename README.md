@@ -1,7 +1,7 @@
 ### Hi, I'm Amadeusz 👋
 
-I'm a software engineer from Poland, in software since 2017.
-These days I build AI agents: assistants that talk to people, call tools and look things up before they answer.
+I'm an engineer from Poland, writing code professionally since 2017.
+These days I build AI agents: assistants that hold a conversation, call tools and look things up before they answer.
 
 ---
 
@@ -14,9 +14,9 @@ questions in a natural conversation.
 - **Agents and tool calling:** letting the advisor drive real product configurators
 - **MCP servers:** giving models a clean, standard way to reach the tools and data they need
 - **RAG:** grounding answers in client manuals and catalogues
-- **Evals:** regression tests for the advisor, scored by an LLM judge, run before releases
+- **Evals:** regression tests for the advisor, scored by an LLM judge
 
-Before AI, I spent years as a full-stack developer and tech lead, mostly with Java, Spring, React and TypeScript.
+Before moving to AI, I spent years as a full-stack developer and tech lead, working with Java, Spring, React and TypeScript, among others.
 
 #### Currently learning
 
