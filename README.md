@@ -7,7 +7,7 @@ These days I build AI agents: assistants that hold a conversation, call tools an
 
 #### What I work on
 
-AI Engineer in the Applied AI team at [Zoovu](https://www.zoovu.com), working on **Zoe**, its AI product advisor.
+AI Engineer in the Applied AI team at Zoovu, working on **[Zoe](https://zoovu.com/ai-shopping-assistant)**, its AI product advisor.
 
 - **Agents and tool calling:** the advisor drives real product configurators
 - **MCP servers** and **RAG** over client manuals and catalogues
