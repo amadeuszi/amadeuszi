@@ -26,7 +26,7 @@ Before moving to AI: years as a full-stack developer and tech lead (Java, Spring
 **[Waymark](https://github.com/amadeuszi/waymark)**: a trip finder that checks its answers, with cited sources
 and hard limits checked in code. Early days, built eval-first.
 
-#### Say hi
+#### Contact me
 
 - LinkedIn: [amadeusz-iwanowski](https://www.linkedin.com/in/amadeusz-iwanowski)
 - Website: [iwanowski.dev](https://iwanowski.dev)
